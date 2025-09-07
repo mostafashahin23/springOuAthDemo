@@ -30,4 +30,9 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
+.vscode/ 
+/target/
+/.idea/
+/*.iml
+/src/main/resources/application.properties
+
